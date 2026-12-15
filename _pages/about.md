@@ -10,13 +10,12 @@ profile:
   image_circular: false # crops the image to make it circular
   more_info: >
 
-news:  true # includes a list of news items
+news: true # includes a list of news items
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
 ---
 
 Researcher at Meta, working on long-context modeling and pretraining.
-
 
 <!-- <ul>
   <li>long-context reasoning</li>
