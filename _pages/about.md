@@ -15,7 +15,7 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
 ---
 
-Researcher at Meta, working on multimodal and long-context modeling.
+Researcher at Meta, working on long-context modeling and pretraining.
 
 
 <!-- <ul>
@@ -28,8 +28,8 @@ Previously: Apple, MIT, Microsoft and University of Edinburgh.
 **(Recurrent) Research Interests:**
 
 <ul>
-  <li>long context modeling with memory,</li>
+  <li>long context modeling,</li>
   <li>test-time training at scale.</li>
 </ul>
 
-I'm currently based in NYC. Feel free to reach out : )
+Happy to chat about research; reach out by email.
