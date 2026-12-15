@@ -9,6 +9,7 @@ This is a personal academic portfolio website built with Jekyll using the al-fol
 ## Build and Development Commands
 
 ### Local Development (Ruby)
+
 ```bash
 bundle install              # Install Ruby dependencies
 bundle exec jekyll serve    # Start dev server at http://localhost:4000
@@ -16,12 +17,14 @@ bundle exec jekyll build    # Build site to _site/
 ```
 
 ### Docker Development
+
 ```bash
 docker compose up                              # Full image at http://localhost:8080
 docker compose -f docker-compose-slim.yml up   # Lightweight image
 ```
 
 ### Code Formatting (Required for CI)
+
 ```bash
 npm install                 # Install Prettier and Liquid plugin
 npx prettier --write .      # Format all files
@@ -45,6 +48,7 @@ npx prettier --check .      # Check formatting (used by CI)
 ## Key Configuration
 
 Site settings in `_config.yml`:
+
 - Personal info: `first_name`, `last_name`, `email`, social links
 - Scholar settings under `scholar:` for bibliography formatting
 - Feature flags: `enable_math`, `enable_masonry`, `enable_medium_zoom`, etc.
@@ -61,6 +65,7 @@ Site settings in `_config.yml`:
 ## CI/CD
 
 Pushes to `master`/`main` trigger GitHub Actions workflow that:
+
 1. Builds Jekyll site with `bundle exec jekyll build`
 2. Runs PurgeCSS to remove unused styles
 3. Deploys to `gh-pages` branch
